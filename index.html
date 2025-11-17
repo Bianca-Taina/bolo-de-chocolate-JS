@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Bolo de Chocolate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍫 Preparando Bolo de Chocolate</h1>
+
+    <div class="ingredientes">
+        <button onclick="adicionar('farinha')">
+            <img src="farinha.png" alt="farinha"><br>Farinha
+        </button>
+
+        <button onclick="adicionar('ovos')">
+            <img src="ovo.jpeg" alt="ovos"><br>Ovos
+        </button>
+
+        <button onclick="adicionar('nescau')">
+            <img src="nescau.jpeg" alt="chocolate"><br>Chocolate
+        </button>
+
+        <button onclick="adicionar('acucar')">
+            <img src="açucar.png" alt="acucar"><br>Açúcar
+        </button>
+    </div>
+
+    <h2 id="status">Status: Adicione ingredientes</h2>
+
+    <div id="area-bolo">
+        <img id="imagem-massa" src="massa.jpeg" class="mostrar">
+        <img id="imagem-bolo" src="bolo.jpeg" class="esconder">
+    </div>
+
+    <button class="acao" onclick="misturar()">Misturar</button>
+    <button class="acao" onclick="assar()">Assar</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

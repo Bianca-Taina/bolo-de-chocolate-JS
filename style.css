@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f3e5ab;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.ingredientes button {
+    border: none;
+    margin: 10px;
+    padding: 10px;
+    background: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 120px;
+}
+
+.ingredientes img {
+    width: 80px;
+}
+
+#area-bolo img {
+    width: 200px;
+    margin-top: 20px;
+}
+
+.acao {
+    padding: 10px 20px;
+    margin: 10px;
+    background: brown;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.mostrar { display: block; }
+.esconder { display: none; }
